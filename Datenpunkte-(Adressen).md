@@ -1,4 +1,4 @@
-# V200KW2/KW1 <--- Ist das das richtige Gerät? ...
+# V200KW2/KW1
 
 | Abfrage (J/N) | Kategorie  | Adresse | Value Factor | Bytes |
 |---------------|------------|---------|--------------|-------|
