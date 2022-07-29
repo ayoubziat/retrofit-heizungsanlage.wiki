@@ -1,2 +1,2 @@
 #define WIFI_SSID "ssid"
-#define WIFI_PW "pw"
+#define WIFI_PASSWORD "pw"
